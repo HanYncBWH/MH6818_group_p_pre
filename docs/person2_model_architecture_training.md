@@ -2,6 +2,18 @@
 
 ## 3. Model Architecture and Training Approach
 
+### 3.0 Research Design Overview
+
+Person 2 frames the project as a conditional market-simulation research problem. The model is not designed as a conventional supervised classifier that predicts only the next mid-price direction. Instead, it estimates a conditional distribution of future market trajectories:
+
+```text
+Y_{t+1:t+H}^{(1:N)} ~ P_theta(Y | X_t, u_t, R)
+```
+
+where `X_t` is the leakage-safe market context available at decision time, `u_t` is the trader's hypothetical execution instruction and `R` represents market rules such as tick size, queue consistency and matching logic. The research hypothesis is that a trajectory-generating model can provide richer execution decision support than static impact formulas because it captures path-dependent liquidity, order-flow response and uncertainty.
+
+The detailed research framing, ablation logic and prototype mapping are provided in `docs/person2_enhanced_research_framework.md`.
+
 ### 3.1 Model Architecture
 
 #### 3.1.1 Research Positioning
@@ -310,4 +322,3 @@ This connects the architecture to the empirical demonstration: even if the proto
 - Zhang, Z., Zohren, S., Roberts, S. (2018/2019). *DeepLOB: Deep Convolutional Neural Networks for Limit Order Books*. https://arxiv.org/abs/1808.03668
 - Cont, R., Kukanov, A., Stoikov, S. (2014). *The Price Impact of Order Book Events*. https://arxiv.org/abs/1011.6402
 - Almgren, R., Chriss, N. (2000/2001). *Optimal Execution of Portfolio Transactions*. https://doi.org/10.21314/JOR.2001.041
-

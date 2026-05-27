@@ -9,6 +9,9 @@ This folder contains a report-ready Person 2 deliverable and a small executable 
 - `docs/person2_model_architecture_training.md`  
   Report-ready Section 3.1-3.4: model architecture, training objective, training process, data feeding and infrastructure assumptions.
 
+- `docs/person2_enhanced_research_framework.md`  
+  Professional research framing for Person 2, including research questions, formal problem formulation, hypothesis, ablation plan and prototype mapping.
+
 - `docs/application2_what_if_market_impact.md`  
   Report-ready Section 5.2: what-if market impact analysis workflow, input/output, economic decision translation, metrics, risks and limitations.
 
