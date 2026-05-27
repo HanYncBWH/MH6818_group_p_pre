@@ -1,0 +1,30 @@
+[
+  {
+    "model": "foundation_simulation",
+    "expected_cost_bps": 27.051785898288013,
+    "p95_cost_bps": 30.519524572018195,
+    "expected_min_liquidity_score": 0.7120117806509726,
+    "assumption": "Path-dependent conditional trajectory simulation with user-order injection."
+  },
+  {
+    "model": "static_twap_proxy",
+    "expected_cost_bps": 4.8059438749942185,
+    "p95_cost_bps": 5.218443874994218,
+    "expected_min_liquidity_score": 0.5789473684210525,
+    "assumption": "Static spread/depth cost proxy with no path-dependent liquidity feedback."
+  },
+  {
+    "model": "visible_book_walk_proxy",
+    "expected_cost_bps": 1.824999999999477,
+    "p95_cost_bps": 1.824999999999477,
+    "expected_min_liquidity_score": 1.0,
+    "assumption": "Immediate visible-depth sweep; ignores hidden liquidity and replenishment."
+  },
+  {
+    "model": "almgren_chriss_style_proxy",
+    "expected_cost_bps": 6.033069832286346,
+    "p95_cost_bps": 6.6393185436251825,
+    "expected_min_liquidity_score": 0.8979591836734694,
+    "assumption": "Static impact-risk trade-off; does not simulate order-flow feedback."
+  }
+]

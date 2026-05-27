@@ -1,0 +1,6 @@
+scenario,description,expected_cost_bps,p95_cost_bps,expected_max_spread,expected_min_depth,expected_min_liquidity_score,decision
+normal_liquidity,Balanced order book with moderate recent flow.,27.439896374429587,31.32934420124531,0.02437857495273666,85053.37955292952,0.7120117806509726,slow_down
+thin_book,Visible depth is materially lower and spread is wider.,82.7824074811997,86.98616257065,0.34998342781097,14688.82,0.06937197419365411,defer_or_split
+high_volatility,Recent trades show unstable short-horizon price moves.,26.915988989962596,160.02521912293525,0.03656786242908766,85053.37955292952,0.7120117806509728,defer_or_split
+buy_side_pressure,Strong bid depth and thin ask depth before a buy order.,70.67397051080384,75.87211291745749,0.17777737706452115,72340.82,0.1470788059149995,defer_or_split
+sell_side_pressure,"Thin bid depth and heavier ask depth, indicating sell-side pressure.",23.18812968877078,27.846768556979335,0.034026225093080786,70053.37955292952,0.7441465682521112,slow_down

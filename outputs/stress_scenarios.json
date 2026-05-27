@@ -1,0 +1,52 @@
+[
+  {
+    "scenario": "normal_liquidity",
+    "description": "Balanced order book with moderate recent flow.",
+    "expected_cost_bps": 27.439896374429587,
+    "p95_cost_bps": 31.32934420124531,
+    "expected_max_spread": 0.02437857495273666,
+    "expected_min_depth": 85053.37955292952,
+    "expected_min_liquidity_score": 0.7120117806509726,
+    "decision": "slow_down"
+  },
+  {
+    "scenario": "thin_book",
+    "description": "Visible depth is materially lower and spread is wider.",
+    "expected_cost_bps": 82.7824074811997,
+    "p95_cost_bps": 86.98616257065,
+    "expected_max_spread": 0.34998342781097,
+    "expected_min_depth": 14688.82,
+    "expected_min_liquidity_score": 0.06937197419365411,
+    "decision": "defer_or_split"
+  },
+  {
+    "scenario": "high_volatility",
+    "description": "Recent trades show unstable short-horizon price moves.",
+    "expected_cost_bps": 26.915988989962596,
+    "p95_cost_bps": 160.02521912293525,
+    "expected_max_spread": 0.03656786242908766,
+    "expected_min_depth": 85053.37955292952,
+    "expected_min_liquidity_score": 0.7120117806509728,
+    "decision": "defer_or_split"
+  },
+  {
+    "scenario": "buy_side_pressure",
+    "description": "Strong bid depth and thin ask depth before a buy order.",
+    "expected_cost_bps": 70.67397051080384,
+    "p95_cost_bps": 75.87211291745749,
+    "expected_max_spread": 0.17777737706452115,
+    "expected_min_depth": 72340.82,
+    "expected_min_liquidity_score": 0.1470788059149995,
+    "decision": "defer_or_split"
+  },
+  {
+    "scenario": "sell_side_pressure",
+    "description": "Thin bid depth and heavier ask depth, indicating sell-side pressure.",
+    "expected_cost_bps": 23.18812968877078,
+    "p95_cost_bps": 27.846768556979335,
+    "expected_max_spread": 0.034026225093080786,
+    "expected_min_depth": 70053.37955292952,
+    "expected_min_liquidity_score": 0.7441465682521112,
+    "decision": "slow_down"
+  }
+]

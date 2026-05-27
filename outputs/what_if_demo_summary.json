@@ -1,0 +1,317 @@
+[
+  {
+    "scenario_id": "scenario_1",
+    "instruction": {
+      "side": "buy",
+      "quantity": 20000,
+      "horizon_steps": 10,
+      "participation_rate": 0.08,
+      "aggressiveness": 0.25,
+      "strategy": "back_loaded"
+    },
+    "summary": {
+      "expected_cost_bps": 26.685721589922096,
+      "median_cost_bps": 26.760900381945433,
+      "p95_cost_bps": 32.14003268209291,
+      "worst_cost_bps": 36.698170008987844,
+      "expected_final_mid_price": 100.42037946922468,
+      "expected_max_spread": 0.02323654304672898,
+      "expected_min_depth": 86946.05681344171,
+      "expected_min_liquidity_score": 0.7636287889966458,
+      "expected_final_order_imbalance": 0.1616397994530509,
+      "path_count": 250.0,
+      "decision": {
+        "action": "slow_down",
+        "explanation": "Execution is feasible but expensive; reduce aggressiveness and prefer passive or participation-capped child orders."
+      }
+    },
+    "sample_path": [
+      {
+        "step": 1,
+        "mid_price": 100.03217151642994,
+        "spread": 0.02006945954763967,
+        "total_depth": 97618.80165289255,
+        "order_imbalance": 0.03463675326736869,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 413.2231404958677,
+        "execution_price": 100.04583295928592,
+        "implementation_shortfall_bps": 4.583295928591724,
+        "liquidity_score": 0.9926627257539113
+      },
+      {
+        "step": 2,
+        "mid_price": 100.05268226245967,
+        "spread": 0.02020110058862344,
+        "total_depth": 96940.26859504133,
+        "order_imbalance": 0.04187868946307356,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 809.9173553719007,
+        "execution_price": 100.06748022969573,
+        "implementation_shortfall_bps": 6.748022969573241,
+        "liquidity_score": 0.9793391304557902
+      },
+      {
+        "step": 3,
+        "mid_price": 100.09626130871581,
+        "spread": 0.02039016996672306,
+        "total_depth": 96033.16900826446,
+        "order_imbalance": 0.051719953043599956,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 1190.082644628099,
+        "execution_price": 100.11197819494855,
+        "implementation_shortfall_bps": 11.197819494854855,
+        "liquidity_score": 0.9611791344578835
+      },
+      {
+        "step": 4,
+        "mid_price": 100.13609252792844,
+        "spread": 0.020633794363508415,
+        "total_depth": 94953.8928016529,
+        "order_imbalance": 0.06367413720442916,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 1553.7190082644627,
+        "execution_price": 100.15263646508608,
+        "implementation_shortfall_bps": 15.263646508607565,
+        "liquidity_score": 0.9391556942142583
+      },
+      {
+        "step": 5,
+        "mid_price": 100.17308849626315,
+        "spread": 0.020930564399319885,
+        "total_depth": 93748.67970066116,
+        "order_imbalance": 0.07734850584021292,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 1900.8264462809916,
+        "execution_price": 100.19041609867347,
+        "implementation_shortfall_bps": 19.041609867346665,
+        "liquidity_score": 0.9140882800566669
+      },
+      {
+        "step": 6,
+        "mid_price": 100.22779606317984,
+        "spread": 0.02128025925924333,
+        "total_depth": 92455.446280162,
+        "order_imbalance": 0.09241806798429139,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 2231.4049586776855,
+        "execution_price": 100.2458886528458,
+        "implementation_shortfall_bps": 24.588865284580663,
+        "liquidity_score": 0.8866648753979242
+      },
+      {
+        "step": 7,
+        "mid_price": 100.2916037252695,
+        "spread": 0.021683660822492068,
+        "total_depth": 91105.28413155102,
+        "order_imbalance": 0.10860748597371761,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 2545.4545454545455,
+        "execution_price": 100.31045731045835,
+        "implementation_shortfall_bps": 31.045731045834657,
+        "liquidity_score": 0.8574619978196385
+      },
+      {
+        "step": 8,
+        "mid_price": 100.3574028709662,
+        "spread": 0.022142426224233073,
+        "total_depth": 89723.68835977267,
+        "order_imbalance": 0.12567819988643084,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 2842.97520661157,
+        "execution_price": 100.37702317325434,
+        "implementation_shortfall_bps": 37.702317325434365,
+        "liquidity_score": 0.8269625298824027
+      },
+      {
+        "step": 9,
+        "mid_price": 100.42954096450829,
+        "spread": 0.02265899874594581,
+        "total_depth": 88331.56495088135,
+        "order_imbalance": 0.14341911700718993,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 3123.9669421487606,
+        "execution_price": 100.44994069071231,
+        "implementation_shortfall_bps": 44.994069071231024,
+        "liquidity_score": 0.7955713397623275
+      },
+      {
+        "step": 10,
+        "mid_price": 100.47800888440813,
+        "spread": 0.02323654304672898,
+        "total_depth": 86946.05681344171,
+        "order_imbalance": 0.1616397994530509,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 3388.4297520661153,
+        "execution_price": 100.49920612444397,
+        "implementation_shortfall_bps": 49.92061244439725,
+        "liquidity_score": 0.7636287889966458
+      }
+    ]
+  },
+  {
+    "scenario_id": "scenario_2",
+    "instruction": {
+      "side": "buy",
+      "quantity": 20000,
+      "horizon_steps": 6,
+      "participation_rate": 0.15,
+      "aggressiveness": 0.55,
+      "strategy": "twap"
+    },
+    "summary": {
+      "expected_cost_bps": 27.447267251008807,
+      "median_cost_bps": 27.387496966952597,
+      "p95_cost_bps": 31.40190923360924,
+      "worst_cost_bps": 32.55397645972342,
+      "expected_final_mid_price": 100.47903383050125,
+      "expected_max_spread": 0.02437857495273666,
+      "expected_min_depth": 85053.37955292952,
+      "expected_min_liquidity_score": 0.7120117806509726,
+      "expected_final_order_imbalance": 0.18748955692168304,
+      "path_count": 250.0,
+      "decision": {
+        "action": "slow_down",
+        "explanation": "Execution is feasible but expensive; reduce aggressiveness and prefer passive or participation-capped child orders."
+      }
+    },
+    "sample_path": [
+      {
+        "step": 1,
+        "mid_price": 100.05234963233414,
+        "spread": 0.020815326249388033,
+        "total_depth": 93910.34700315457,
+        "order_imbalance": 0.07549384304380513,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 3911.6719242902204,
+        "execution_price": 100.07660325962509,
+        "implementation_shortfall_bps": 7.660325962508807,
+        "liquidity_score": 0.9207339202762947
+      },
+      {
+        "step": 2,
+        "mid_price": 100.12082599280475,
+        "spread": 0.02161758013851178,
+        "total_depth": 90798.69274447949,
+        "order_imbalance": 0.11235081637384853,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 3680.336487907465,
+        "execution_price": 100.14573819910143,
+        "implementation_shortfall_bps": 14.573819910143017,
+        "liquidity_score": 0.8571887019423906
+      },
+      {
+        "step": 3,
+        "mid_price": 100.22454407204545,
+        "spread": 0.0223919292287687,
+        "total_depth": 88488.99745110411,
+        "order_imbalance": 0.14138483776820998,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 3449.0010515247104,
+        "execution_price": 100.24998421975393,
+        "implementation_shortfall_bps": 24.998421975392663,
+        "liquidity_score": 0.8064950048368912
+      },
+      {
+        "step": 4,
+        "mid_price": 100.28708303808043,
+        "spread": 0.023121509190287045,
+        "total_depth": 86836.90850927445,
+        "order_imbalance": 0.16309990456664974,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 3217.6656151419556,
+        "execution_price": 100.31290709152991,
+        "implementation_shortfall_bps": 31.290709152990814,
+        "liquidity_score": 0.766464590061056
+      },
+      {
+        "step": 5,
+        "mid_price": 100.38050248529984,
+        "spread": 0.023789050055217083,
+        "total_depth": 85724.05677571229,
+        "order_imbalance": 0.178199023691279,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 2986.330178759201,
+        "execution_price": 100.40655839569126,
+        "implementation_shortfall_bps": 40.65583956912633,
+        "liquidity_score": 0.735410006865883
+      },
+      {
+        "step": 6,
+        "mid_price": 100.47753667047061,
+        "spread": 0.02437857495273666,
+        "total_depth": 85053.37955292952,
+        "order_imbalance": 0.18748955692168304,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 2754.994742376446,
+        "execution_price": 100.5036698284217,
+        "implementation_shortfall_bps": 50.36698284217067,
+        "liquidity_score": 0.7120117806509726
+      }
+    ]
+  },
+  {
+    "scenario_id": "scenario_3",
+    "instruction": {
+      "side": "buy",
+      "quantity": 20000,
+      "horizon_steps": 3,
+      "participation_rate": 0.3,
+      "aggressiveness": 0.9,
+      "strategy": "front_loaded"
+    },
+    "summary": {
+      "expected_cost_bps": 33.39649289215597,
+      "median_cost_bps": 33.485561757400966,
+      "p95_cost_bps": 36.23087666991559,
+      "worst_cost_bps": 38.201963128213016,
+      "expected_final_mid_price": 100.53396975767325,
+      "expected_max_spread": 0.026033635732172267,
+      "expected_min_depth": 79642.7725490196,
+      "expected_min_liquidity_score": 0.6264759535895893,
+      "expected_final_order_imbalance": 0.26382244522105514,
+      "path_count": 250.0,
+      "decision": {
+        "action": "defer_or_split",
+        "explanation": "Projected tail cost or liquidity depletion is high; split the parent order, use a longer window, or wait for book replenishment."
+      }
+    },
+    "sample_path": [
+      {
+        "step": 1,
+        "mid_price": 100.15534239860588,
+        "spread": 0.02285558823530581,
+        "total_depth": 84711.17647058824,
+        "order_imbalance": 0.19228659319903613,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 11176.470588235294,
+        "execution_price": 100.20474724457569,
+        "implementation_shortfall_bps": 20.474724457568527,
+        "liquidity_score": 0.756401236323584
+      },
+      {
+        "step": 2,
+        "mid_price": 100.35542018152901,
+        "spread": 0.025149382238852536,
+        "total_depth": 79642.7725490196,
+        "order_imbalance": 0.268162781975416,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 6274.509803921569,
+        "execution_price": 100.40241867679745,
+        "implementation_shortfall_bps": 40.24186767974527,
+        "liquidity_score": 0.646283351871717
+      },
+      {
+        "step": 3,
+        "mid_price": 100.53423882134875,
+        "spread": 0.026033635732172267,
+        "total_depth": 79916.28917647059,
+        "order_imbalance": 0.26382244522105514,
+        "realized_volatility_bps": 1.5,
+        "executed_qty": 2549.0196078431372,
+        "execution_price": 100.57258796542583,
+        "implementation_shortfall_bps": 57.25879654258251,
+        "liquidity_score": 0.6264759535895893
+      }
+    ]
+  }
+]

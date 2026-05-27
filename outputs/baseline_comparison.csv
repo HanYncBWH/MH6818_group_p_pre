@@ -1,0 +1,5 @@
+model,expected_cost_bps,p95_cost_bps,expected_min_liquidity_score,assumption
+foundation_simulation,27.051785898288013,30.519524572018195,0.7120117806509726,Path-dependent conditional trajectory simulation with user-order injection.
+static_twap_proxy,4.8059438749942185,5.218443874994218,0.5789473684210525,Static spread/depth cost proxy with no path-dependent liquidity feedback.
+visible_book_walk_proxy,1.824999999999477,1.824999999999477,1.0,Immediate visible-depth sweep; ignores hidden liquidity and replenishment.
+almgren_chriss_style_proxy,6.033069832286346,6.6393185436251825,0.8979591836734694,Static impact-risk trade-off; does not simulate order-flow feedback.
