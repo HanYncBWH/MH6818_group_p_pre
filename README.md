@@ -24,6 +24,9 @@ This folder contains a report-ready Person 2 deliverable and a small executable 
 - `docs/baseline_and_stress_results.md`  
   Report-ready baseline comparison and stress scenario results.
 
+- `docs/fi2010_adapter_results.md`  
+  Results from the dedicated FI-2010 adapter using the real nested FI-2010 zip file when available.
+
 - `src/market_sim_execution/`  
   Minimal research prototype with feature encoding, conditional trajectory simulation and impact analysis.
 
@@ -41,6 +44,7 @@ python scripts/run_what_if_demo.py
 python scripts/run_baseline_comparison.py
 python scripts/run_stress_scenarios.py
 python scripts/run_visualizations.py
+python scripts/run_fi2010_adapter_demo.py
 ```
 
 The demo writes:
@@ -56,6 +60,16 @@ outputs/stress_scenarios.md
 outputs/visualization_results.md
 outputs/figures/*.png
 outputs/figures/*.svg
+outputs/fi2010_adapter_summary.json
+outputs/fi2010_adapter_summary.md
+outputs/fi2010_adapter_feature_preview.csv
+```
+
+To run the adapter on a real FI-2010 text file, place the file under `data/fi2010/`
+or pass it explicitly:
+
+```powershell
+python scripts/run_fi2010_adapter_demo.py --data-path data\fi2010\Train_Dst_NoAuction_DecPre_CF_7.txt
 ```
 
 ## Research Boundary

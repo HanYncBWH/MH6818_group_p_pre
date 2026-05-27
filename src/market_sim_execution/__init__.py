@@ -11,6 +11,19 @@ from .baselines import (
     visible_book_walk_proxy,
 )
 from .scenarios import StressScenario, build_stress_scenarios, run_stress_scenario_analysis
+from .fi2010_adapter import (
+    FI2010LoadResult,
+    build_windows_from_fi2010,
+    create_demo_fi2010_matrix,
+    detect_fi2010_orientation,
+    fi2010_samples_to_snapshots,
+    find_fi2010_file,
+    find_fi2010_zip_member,
+    load_fi2010_array,
+    load_fi2010_text,
+    load_fi2010_zip,
+    summarize_fi2010_loaded_data,
+)
 from .types import LOBSnapshot, MarketTrajectoryPoint, OrderEvent, TradeInstruction
 
 __all__ = [
@@ -33,4 +46,15 @@ __all__ = [
     "StressScenario",
     "build_stress_scenarios",
     "run_stress_scenario_analysis",
+    "FI2010LoadResult",
+    "detect_fi2010_orientation",
+    "load_fi2010_text",
+    "load_fi2010_array",
+    "fi2010_samples_to_snapshots",
+    "summarize_fi2010_loaded_data",
+    "build_windows_from_fi2010",
+    "create_demo_fi2010_matrix",
+    "find_fi2010_file",
+    "find_fi2010_zip_member",
+    "load_fi2010_zip",
 ]
