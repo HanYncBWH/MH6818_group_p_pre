@@ -49,10 +49,10 @@ Summary:
 | Total FI-2010 features loaded | 144 |
 | LOB features used by prototype | 40 |
 | Label columns | 5 |
-| Mean relative spread | 20.4558 bps |
+| Mean relative spread | 17.6865 bps |
 | Mean total depth | 20.00 |
 | Mean order imbalance | 0.000000 |
-| Realized volatility proxy | 109.0371 bps |
+| Realized volatility proxy | 77.1113 bps |
 | Leakage-safe windows produced | 9986 |
 
 Last-horizon label distribution:
@@ -72,4 +72,3 @@ The values should be interpreted carefully because this run uses the Decimal Pre
 ## 6. Boundary
 
 FI-2010 is useful for demonstrating market-state modelling and feature preparation. It does not contain full order-message data such as individual add/cancel/trade events or internal execution records. Therefore it supports the data-preparation and market-state side of Person 2, but it cannot fully validate counterfactual market impact from user-injected institutional orders. The what-if execution simulator still requires either synthetic controlled scenarios or production data with order-level messages and execution records.
-

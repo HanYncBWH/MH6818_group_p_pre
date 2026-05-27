@@ -24,6 +24,13 @@ from .fi2010_adapter import (
     load_fi2010_zip,
     summarize_fi2010_loaded_data,
 )
+from .fi2010_evaluation import (
+    classification_report,
+    compute_fi2010_market_state_series,
+    confusion_matrix,
+    nearest_centroid_predict,
+    run_fi2010_market_state_baseline,
+)
 from .types import LOBSnapshot, MarketTrajectoryPoint, OrderEvent, TradeInstruction
 
 __all__ = [
@@ -57,4 +64,9 @@ __all__ = [
     "find_fi2010_file",
     "find_fi2010_zip_member",
     "load_fi2010_zip",
+    "classification_report",
+    "confusion_matrix",
+    "nearest_centroid_predict",
+    "run_fi2010_market_state_baseline",
+    "compute_fi2010_market_state_series",
 ]

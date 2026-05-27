@@ -16,10 +16,10 @@ This output validates the FI-2010 adapter used by the Person 2 prototype.
 - Total FI-2010 features loaded: `144`
 - LOB features used by prototype: `40`
 - Label columns: `5`
-- Mean relative spread: `20.4558 bps`
+- Mean relative spread: `17.6865 bps`
 - Mean total depth: `20.00`
 - Mean order imbalance: `0.000000`
-- Realized volatility proxy: `109.0371 bps`
+- Realized volatility proxy: `77.1113 bps`
 - Last-horizon label distribution: `{'1': 4281, '2': 2182, '3': 3537}`
 
 ## Leakage-Safe Window Construction

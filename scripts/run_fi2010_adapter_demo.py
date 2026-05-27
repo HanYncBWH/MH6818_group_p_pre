@@ -115,7 +115,7 @@ def main() -> None:
             source_type="generated_fi2010_format_demo_fixture",
         )
 
-    summary = dict(summarize_fi2010_loaded_data(loaded))
+    summary = dict(summarize_fi2010_loaded_data(loaded, max_snapshots=args.max_samples))
     windows = dict(
         build_windows_from_fi2010(
             loaded,

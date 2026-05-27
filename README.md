@@ -27,6 +27,9 @@ This folder contains a report-ready Person 2 deliverable and a small executable 
 - `docs/fi2010_adapter_results.md`  
   Results from the dedicated FI-2010 adapter using the real nested FI-2010 zip file when available.
 
+- `docs/fi2010_evaluation_results.md`  
+  Evaluation metrics and visualization index for the real FI-2010 market-state baseline run.
+
 - `src/market_sim_execution/`  
   Minimal research prototype with feature encoding, conditional trajectory simulation and impact analysis.
 
@@ -45,6 +48,7 @@ python scripts/run_baseline_comparison.py
 python scripts/run_stress_scenarios.py
 python scripts/run_visualizations.py
 python scripts/run_fi2010_adapter_demo.py
+python scripts/run_fi2010_evaluation_visualizations.py
 ```
 
 The demo writes:
@@ -63,6 +67,12 @@ outputs/figures/*.svg
 outputs/fi2010_adapter_summary.json
 outputs/fi2010_adapter_summary.md
 outputs/fi2010_adapter_feature_preview.csv
+outputs/fi2010_evaluation_results.json
+outputs/fi2010_evaluation_results.md
+outputs/fi2010_evaluation_metrics.csv
+outputs/fi2010_visualization_results.md
+outputs/figures/fi2010_figure_*.png
+outputs/figures/fi2010_figure_*.svg
 ```
 
 To run the adapter on a real FI-2010 text file, place the file under `data/fi2010/`
